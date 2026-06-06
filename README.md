@@ -29,7 +29,6 @@ The performance of the models is evaluated out-of-sample using $R^2$ scores acro
 - The **Enhanced CIR (Regression) Model** proved to be the best-performing model, achieving an overall pooled $R^2$ of **~0.90**.
 
 ## How to Run
-1. Upload the files to a new GitHub repository.
-2. Update the `YOUR_USERNAME` and `YOUR_REPO_NAME` placeholders in the "Open in Colab" link above.
-3. Click the Colab badge to open the notebook.
-4. Ensure the `.csv` data files are uploaded to your Colab session environment before executing the cells.
+1. Click the Colab badge to open the notebook.(https://colab.research.google.com/drive/1BqllTvcjR-XiMi-B_VYDTvDei6vf-Y-w?usp=sharing)
+
+2. Or, run the notebook(model.ipynb) locally by ensuring the `.csv` data files are uploaded to your local session environment before executing the cells.
